@@ -1,0 +1,17 @@
+{
+  "name": "prj-vendor-rfp-selection-matrix",
+  "displayName": "Weighted Vendor Evaluation Matrices and Procurement Due Diligence (Xây dựng ma trận đánh giá nhà cung cấp có trọng số và thẩm định mua sắm)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-vendor-rfp-selection-matrix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Weighted Vendor Evaluation Matrices and Procurement Due Diligence | Xây dựng ma trận đánh giá nhà cung cấp có trọng số và thẩm định mua sắm - Thiết lập bảng chấm điểm RFP có trọng số",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-vendor-rfp-selection-matrix (Xây dựng ma trận đánh giá nhà cung cấp có trọng số và thẩm định mua sắm) to my current task",
+    "Validate inputs and checklist for prj-vendor-rfp-selection-matrix"
+  ]
+}
